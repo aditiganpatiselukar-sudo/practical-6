@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seminar Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e6f2ff;
+        }
+
+        form {
+            width: 500px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            border: 2px solid #007BFF;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        legend {
+            font-weight: bold;
+            color: #007BFF;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 7px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .inline {
+            width: auto;
+            margin-right: 10px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+
+<form>
+    <h2 style="text-align:center;">Seminar Registration Form</h2>
+
+    <!-- Personal Details -->
+    <fieldset>
+        <legend>Personal Details</legend>
+
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Contact Number:</label>
+        <input type="tel" name="phone">
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" class="inline"> Male
+        <input type="radio" name="gender" class="inline"> Female
+        <input type="radio" name="gender" class="inline"> Other
+    </fieldset>
+
+    <!-- Seminar Details -->
+    <fieldset>
+        <legend>Seminar Details</legend>
+
+        <label>Select Seminar Topic:</label>
+        <select>
+            <option>--Select Topic--</option>
+            <option>Artificial Intelligence</option>
+            <option>Web Development</option>
+            <option>Data Science</option>
+            <option>Cyber Security</option>
+        </select>
+
+        <label>Mode of Attendance:</label>
+        <input type="radio" name="mode" class="inline"> Online
+        <input type="radio" name="mode" class="inline"> Offline
+
+        <label>Preferred Session:</label>
+        <select>
+            <option>--Select Session--</option>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Evening</option>
+        </select>
+    </fieldset>
+
+    <!-- Interests -->
+    <fieldset>
+        <legend>Areas of Interest</legend>
+
+        <input type="checkbox" class="inline"> Workshops
+        <input type="checkbox" class="inline"> Networking
+        <input type="checkbox" class="inline"> Certification
+        <input type="checkbox" class="inline"> Internship Opportunities
+    </fieldset>
+
+    <!-- Declaration -->
+    <fieldset>
+        <legend>Declaration</legend>
+
+        <input type="checkbox" required class="inline">
+        I agree to the terms and conditions.
+    </fieldset>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
